@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="GorselProgramlamaVizeOdev2.RenkPage"
+             Title="Renk Seçici"
+             Padding="20">
+
+    <StackLayout Spacing="15">
+        <Label Text="Kırmızı" TextColor="White"/>
+        <Slider x:Name="sliderRed" Minimum="0" Maximum="255" ValueChanged="Slider_ValueChanged" ThumbColor="White" />
+        <Label x:Name="lblRed" Text="0" />
+
+        <Label Text="Yeşil" TextColor="White"/>
+        <Slider x:Name="sliderGreen" Minimum="0" Maximum="255" ValueChanged="Slider_ValueChanged" ThumbColor="White"/>
+        <Label x:Name="lblGreen" Text="0" />
+
+        <Label Text="Mavi" TextColor="White"/>
+        <Slider x:Name="sliderBlue" Minimum="0" Maximum="255" ValueChanged="Slider_ValueChanged" ThumbColor="White"/>
+        <Label x:Name="lblBlue" Text="0" />
+
+        <Label Text="Oluşturulan Renk Kodu:" TextColor="White"/>
+        <Label x:Name="lblRenkKodu" Text="#000000" FontSize="18"  />
+
+        <Button Text="Kopyala" Clicked="ButtonKopyala_Clicked"/>
+        <Button Text="Rastgele Renk" Clicked="ButtonRastgele_Clicked"/>
+    </StackLayout>
+</ContentPage>

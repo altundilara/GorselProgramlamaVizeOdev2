@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="GorselProgramlamaVizeOdev2.KrediPage"
+             Title="Kredi Hesaplama"
+             Padding="20">
+
+    <StackLayout Spacing="15">
+        <Label Text="Kredi Türü" />
+        <Picker x:Name="pickerKrediTuru">
+            <Picker.Items>
+                <x:String>İhtiyaç Kredisi</x:String>
+                <x:String>Taşıt Kredisi</x:String>
+                <x:String>Konut Kredisi</x:String>
+                <x:String>Ticari Kredi</x:String>
+            </Picker.Items>
+        </Picker>
+
+        <Label Text="Kredi Tutarı" />
+        <Entry x:Name="entryTutar" Keyboard="Numeric" Placeholder="Tutarı giriniz" />
+
+        <Label Text="Faiz Oranı (%)" />
+        <Entry x:Name="entryFaiz" Keyboard="Numeric" Placeholder="Faiz oranını giriniz" />
+
+        <Label Text="Vade (Ay)" />
+        <Slider x:Name="sliderVade" Minimum="1" Maximum="120" ValueChanged="SliderVade_ValueChanged"/>
+        <Label x:Name="lblVade" Text="1 Ay" />
+
+        <Button Text="Hesapla" Clicked="ButtonHesapla_Clicked" />
+
+        <Label x:Name="lblSonuc" Text="" FontSize="18" TextColor="Green"/>
+    </StackLayout>
+</ContentPage>
